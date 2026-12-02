@@ -1,0 +1,14 @@
+C:\Users\geral\CSCI1250\Final exam coding questions\FInal Questions\bin\Debug\net10.0\FInal Questions.exe
+C:\Users\geral\CSCI1250\Final exam coding questions\FInal Questions\bin\Debug\net10.0\FInal Questions.deps.json
+C:\Users\geral\CSCI1250\Final exam coding questions\FInal Questions\bin\Debug\net10.0\FInal Questions.runtimeconfig.json
+C:\Users\geral\CSCI1250\Final exam coding questions\FInal Questions\bin\Debug\net10.0\FInal Questions.dll
+C:\Users\geral\CSCI1250\Final exam coding questions\FInal Questions\bin\Debug\net10.0\FInal Questions.pdb
+C:\Users\geral\CSCI1250\Final exam coding questions\FInal Questions\obj\Debug\net10.0\FInal Questions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\geral\CSCI1250\Final exam coding questions\FInal Questions\obj\Debug\net10.0\FInal Questions.AssemblyInfoInputs.cache
+C:\Users\geral\CSCI1250\Final exam coding questions\FInal Questions\obj\Debug\net10.0\FInal Questions.AssemblyInfo.cs
+C:\Users\geral\CSCI1250\Final exam coding questions\FInal Questions\obj\Debug\net10.0\FInal Questions.csproj.CoreCompileInputs.cache
+C:\Users\geral\CSCI1250\Final exam coding questions\FInal Questions\obj\Debug\net10.0\FInal Questions.dll
+C:\Users\geral\CSCI1250\Final exam coding questions\FInal Questions\obj\Debug\net10.0\refint\FInal Questions.dll
+C:\Users\geral\CSCI1250\Final exam coding questions\FInal Questions\obj\Debug\net10.0\FInal Questions.pdb
+C:\Users\geral\CSCI1250\Final exam coding questions\FInal Questions\obj\Debug\net10.0\FInal Questions.genruntimeconfig.cache
+C:\Users\geral\CSCI1250\Final exam coding questions\FInal Questions\obj\Debug\net10.0\ref\FInal Questions.dll
